@@ -10,3 +10,23 @@ make commits, work with branches and publish the work on GitHub.For more informa
 - [Installation](#installation)
 - [Usage](#usage)
 - [License](#license)
+
+## Introduction
+
+This section introduces the project and its goals.
+
+## Features
+
+The main features of the project will be listed here.
+
+## Installation
+
+Instructions to install the project will be added here.
+
+## Usage
+
+Instructions to use the project will be added here.
+
+## License
+
+This project is under the MIT License.
