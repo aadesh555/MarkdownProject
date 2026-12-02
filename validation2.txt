@@ -1,0 +1,127 @@
+commit 911b7ebb43de119a4dd5b1b82b4ddf6ce1723fd1
+Merge: 3624a76 bffccfa
+Author: aadesh555 <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 14:41:34 2026 +0100
+
+    Merge pull request #2 from aadesh555/feature/1-contribution-guidelines
+    
+    Add contribution guidelines
+
+commit bffccfaa6e09de216b13af2c324ebe7ade482e2c
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 14:16:30 2026 +0100
+
+    Add contribution guidelines
+
+ CONTRIBUTING.md | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+commit 3624a7626b5a1d56d0babd2125435bd3e94418fe
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 12:18:01 2026 +0100
+
+    Add validation 1 file
+
+ validation1.txt | 100 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 100 insertions(+)
+
+commit 4ced24a7945ba6263db0b70e91b7975324b61cec
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 12:14:57 2026 +0100
+
+    Update Introduction of README.md
+
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit f7552981f41eeba678e96edbf8caf8de0cec3f8a
+Merge: 0423d96 85aa793
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 11:57:54 2026 +0100
+
+    Merge add-license branch into main
+
+commit 85aa7935a9600a91f0a1e2233235877b38d46f79
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 09:43:34 2026 +0100
+
+    Add MIT License
+
+ LICENSE.md | 21 +++++++++++++++++++++
+ 1 file changed, 21 insertions(+)
+
+commit 0423d96ecd3e9f75cb1cfd6e3a96ddb3d6bf04e2
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 09:42:09 2026 +0100
+
+    Add project logo to README
+
+ README.md                           |   2 +-
+ images/{logo.png.webp => logo.webp} | Bin
+ logo.png.webp                       | Bin 26552 -> 0 bytes
+ 3 files changed, 1 insertion(+), 1 deletion(-)
+
+commit e8bdd41ef217838f77a16c7dab527f100c0d1123
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 08:40:45 2026 +0100
+
+    Enhance README with formatting
+
+ README.md | 19 +++++++++++++++----
+ 1 file changed, 15 insertions(+), 4 deletions(-)
+
+commit 993d255e69f728d0a19825d03abfa56c6a6d9da1
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Wed Dec 2 08:27:47 2026 +0100
+
+    Add feature list table to README
+
+ README.md            |  14 +++++++++++++-
+ images/logo.png.webp | Bin 0 -> 26552 bytes
+ logo.png.webp        | Bin 0 -> 26552 bytes
+ 3 files changed, 13 insertions(+), 1 deletion(-)
+
+commit 980f05c12107061ce6789dfefec20c98c77e06e8
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Tue Dec 1 17:25:16 2026 +0100
+
+    Add sections to README
+
+ README.md | 22 +++++++++++++++++++++-
+ 1 file changed, 21 insertions(+), 1 deletion(-)
+
+commit 430aef1ebe7a42af976299d683e88b265d69d256
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Tue Dec 1 17:20:18 2026 +0100
+
+    Add hyperlinks to README
+
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit cacccf786e1b3569f6d5b13ce82b07f61c7efa29
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Sat Nov 28 21:35:34 2026 +0100
+
+    Add Table of Contents to README
+
+ README.md | 10 +++++++++-
+ 1 file changed, 9 insertions(+), 1 deletion(-)
+
+commit 7f838b5f8dcde345e110b61058080fc79e179097
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Sat Nov 28 21:03:40 2026 +0100
+
+    Add README with project introduction
+
+ README.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 607dfbefe862a6c4e6ee57c63ed94f456dd25e8e
+Author: Aadesh <aadepokh@iespoblenou.org>
+Date:   Sat Nov 28 18:25:48 2026 +0100
+
+    Initial commit with .gitignore
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
