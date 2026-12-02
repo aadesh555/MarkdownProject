@@ -14,6 +14,7 @@ make commits, work with branches and publish the work on GitHub. For more inform
 ## Introduction
 
 This section introduces the project and its goals.
+This README is part of a Git and Markdown practice.
 
 ![Project Logo](images/logo.webp)
 
