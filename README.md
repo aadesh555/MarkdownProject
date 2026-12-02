@@ -15,7 +15,7 @@ make commits, work with branches and publish the work on GitHub. For more inform
 
 This section introduces the project and its goals.
 
-![Project Logo](logo.png.webp)
+![Project Logo](images/logo.webp)
 
 ## Features
 
